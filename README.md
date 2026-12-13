@@ -1,3 +1,5 @@
+# JSONPlaceholder Explorer — React
+
 **Nombre de la aplicación:** JSONPlaceholder Explorer — React  
 **Creador:** Edgar Constanza  
 **Grupo:** WDFRT2  
